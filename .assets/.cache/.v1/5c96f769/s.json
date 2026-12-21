@@ -1,1 +1,1 @@
-{"run":"50802364123","url":"","port":"","health":"","restarts":0,"up":20719,"ts":1797877423,"status":"running","err":"[12/4835] ERR 12gjgrf@hotmail.com:12himaxA | [net_ConnectionError] ","next":"villeyidea/assets-5c96f769","next_ts":1797877423}
+{"run":"50802364123","url":"","port":"","health":"","restarts":0,"up":21005,"ts":1797877709,"status":"stopped","err":"[12/4835] ERR 12gjgrf@hotmail.com:12himaxA | [net_ConnectionError] ","next":"villeyidea/assets-5c96f769","next_ts":1797877423}
