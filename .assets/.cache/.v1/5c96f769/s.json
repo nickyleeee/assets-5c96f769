@@ -1,1 +1,1 @@
-{"run":"50802364123","url":"","port":"","health":"","restarts":0,"up":19988,"ts":1797876692,"status":"running","err":"","next":"","next_ts":0}
+{"run":"50802364123","url":"","port":"","health":"","restarts":0,"up":20290,"ts":1797876994,"status":"running","err":"[12/4835] ERR 12gjgrf@hotmail.com:12himaxA | [net_ConnectionError] ","next":"","next_ts":0}
